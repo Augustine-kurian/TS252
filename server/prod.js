@@ -57,7 +57,8 @@ const server = http.createServer(async (req, res) => {
   if (secure) res.setHeader('Strict-Transport-Security', 'max-age=15552000');
   try {
     // The API code reads the client address from req.socket; behind a proxy that must be the real visitor, not the proxy.
-    Object.defineProperty(req, 'socket', { value: { remoteAddress: clientAddress(req) }, configurable: true });
+    // Object.defineProperty(req, 'socket', { value: { remoteAddress: clientAddress(req) }, configurable: true });
+   Object.defineProperty(req.socket, 'remoteAddress', { value: clientAddress(req), configurable: true });
     const pathname = new URL(req.url, 'http://x').pathname;
     if (pathname === '/healthz') { db.prepare('SELECT 1').get(); res.setHeader('Cache-Control', 'no-store'); res.setHeader('Content-Type', 'text/plain'); return res.end('ok'); }
     if (await api(req, res)) return;
