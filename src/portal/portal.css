@@ -1,0 +1,55 @@
+/* Additions to the .ta system for the role dashboards. Same black-and-red palette. */
+.ta{--bg:#090909;--side:#0B0B0B;--card:#141414;--elev:#191919;--red:#E50914;--redbtn:#C8101C;--crim:#A30813;--redsurf:#25090D}
+.ta .ta-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.ta .ta-grid.half{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ta .ta-card{display:block}.ta .ta-card>*+*{margin-top:12px}
+.ta a.ta-btn{display:inline-block;color:#fff}.ta label.ta-btn{display:inline-block;cursor:pointer}
+.ta .ta-btn.big{min-height:48px;padding:12px 20px;font-size:15px}
+.ta-u{text-decoration:underline!important;text-underline-offset:3px}
+.ta textarea.ta-input{resize:vertical;font:inherit;color:inherit}
+.ta-banner.ta-bad{border-color:var(--redbd);background:var(--redsurf);color:#fff}
+.ta-link{display:inline-block;word-break:break-all;background:#0b0b0b;border:1px solid var(--bd);border-radius:6px;padding:2px 8px;user-select:all}
+.ta-x{float:right;background:none;border:0;cursor:pointer;font-size:18px;line-height:1}
+.ta-barrow{display:grid;grid-template-columns:minmax(90px,28%) 1fr auto;gap:12px;align-items:center;padding:4px 0}.ta-barrow .ta-bar{margin:0}.ta-barrow span{color:var(--tx2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ta-bar.big{height:12px;border-radius:6px}
+.ta-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.ta-steps li{border-top:3px solid var(--bd);padding-top:8px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);overflow:hidden;text-overflow:ellipsis}
+.ta-steps li.on{border-color:var(--red);color:#fff}
+.ta-bigname{font:600 22px Georgia,serif}.ta-lead{font:20px Georgia,serif}
+.ta-qr{margin:0;display:grid;justify-items:center;gap:8px}.ta-qr div{width:200px;background:#fff;border-radius:8px;padding:6px}.ta-qr svg{display:block;width:100%}.ta-qr figcaption{color:var(--tx2);font-size:12px;word-break:break-all;text-align:center}
+.ta details summary{cursor:pointer;color:var(--tx2);min-height:32px}
+.ta-floor{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px;align-items:start}
+.ta-table{background:var(--card);border:1px solid var(--bd);border-left:3px solid var(--bd);border-radius:12px;padding:14px;display:grid;gap:8px}
+.ta-table.s-ready,.ta-table.s-bill-requested,.ta-table.s-payment-pending{border-left-color:var(--red)}
+.ta-table.s-seated,.ta-table.s-ordering,.ta-table.s-preparing,.ta-table.s-served{border-left-color:var(--crim)}
+.ta-alert{color:#ff8a90;font-size:13px}
+.ta-ticket{border-top:1px solid #222;padding-top:8px;display:grid;gap:6px}
+.ta .ta-drawer.wide{width:min(100%,640px)}
+.ta .ta-drawer{box-shadow:-20px 0 60px rgba(0,0,0,.6)}
+.ta-seg.wrap{flex-wrap:wrap}
+.ta-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.ta-tiles button{background:var(--elev);border:1px solid var(--bd);border-radius:10px;padding:12px;text-align:left;display:grid;gap:4px;cursor:pointer;min-height:72px}
+.ta-tiles button[aria-pressed=true]{border-color:var(--red);background:var(--redsurf)}.ta-tiles button:disabled{opacity:.4;cursor:not-allowed}.ta-tiles small{color:var(--mute)}
+.ta-pick{border:1px solid var(--redbd);background:var(--redsurf);border-radius:10px;padding:12px;display:grid;gap:10px}
+.ta-chip{display:flex;gap:6px;align-items:center;border:1px solid var(--bd);border-radius:999px;padding:8px 14px}
+.ta-qty{font-size:24px;min-width:40px;text-align:center;align-self:center}
+.ta-due{font-size:20px}.ta-due b{color:#fff}
+.ta-kanban{display:grid;grid-auto-flow:column;grid-auto-columns:220px;gap:12px;overflow-x:auto;padding-bottom:12px}
+.ta-kanban section{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px;display:grid;gap:8px;align-content:start;min-height:220px}
+.ta-kanban h3{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between}
+.ta-kanban button{background:var(--elev);border:1px solid var(--bd);border-radius:8px;padding:10px;text-align:left;display:grid;gap:4px;cursor:grab}
+.ta-kanban button:hover{border-color:var(--redbd)}.ta-kanban button span{color:var(--tx2)}
+.ta-clock{text-align:center}.ta-clock b{font:700 56px ui-monospace,monospace;display:block}.ta-clock span{color:var(--tx2)}
+.ta-chapters{list-style:none;margin:0;padding:0;display:grid;gap:4px}.ta-chapters li{padding:10px 12px;border:1px solid var(--bd);border-radius:8px;color:var(--mute)}.ta-chapters li.on{border-color:var(--red);background:var(--redsurf);color:#fff}.ta-chapters li.done{color:var(--tx2)}.ta-chapters span{color:var(--red);margin-right:8px}
+.ta .ta-input.ta-auto{width:auto}
+.ta-cam,.ta-media{width:100%;max-height:220px;object-fit:contain;background:#000;border-radius:8px}
+.ta-st-suspended,.ta-st-failed,.ta-st-rejected,.ta-st-lost{border-color:#6b2328;background:#220b0d;color:#ff8a90}
+.ta-st-succeeded,.ta-st-approved,.ta-st-paid,.ta-st-published,.ta-st-available,.ta-st-ready{border-color:#2f5d49;background:#0f1d17}
+@media (max-width:1100px){.ta .ta-grid.half{grid-template-columns:1fr}}
+@media (max-width:600px){.ta-floor{grid-template-columns:1fr}.ta-steps li{font-size:9px;letter-spacing:.06em}.ta-name{display:none}.ta-top{padding:10px 12px}.ta-user{gap:6px}}
+/* Nothing may widen the page on a phone: grid tracks can shrink below their content. */
+.ta .ta-page{grid-template-columns:minmax(0,1fr)}
+@media (max-width:1100px){.ta .ta-grid.half{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:820px){.ta.ta-shell{grid-template-columns:minmax(0,1fr)}.ta .ta-top{flex-wrap:wrap}.ta .ta-user{flex-wrap:wrap}}
+.ta .ta-seg{flex-wrap:wrap}
+@media (max-width:600px){.ta .ta-page .ta-grid{grid-template-columns:minmax(0,1fr)!important}}

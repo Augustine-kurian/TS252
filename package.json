@@ -1,0 +1,33 @@
+{
+  "name": "ts252-nyc",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "start": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "build:review": "vite build --mode review --outDir dist-review",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run",
+    "admin:create": "node scripts/create-admin.mjs",
+    "start:prod": "node server/prod.js",
+    "demo": "./start-demo.sh",
+    "demo:seed": "node scripts/demo.mjs seed",
+    "demo:disable": "node scripts/demo.mjs disable",
+    "demo:remove": "node scripts/demo.mjs remove"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

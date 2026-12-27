@@ -1,0 +1,90 @@
+/* TS252 — THE CONTROL ROOM. Every rule is scoped under .ta so it can never touch the public site. */
+.ta{--bg:#090909;--side:#0B0B0B;--head:#0D0D0D;--card:#141414;--elev:#191919;--input:#111;--th:#161616;--hover:#1D1113;--red:#E50914;--redbtn:#C8101C;--crim:#A30813;--redsurf:#25090D;--redbd:#541017;--tx:#fff;--tx2:#B8B8B8;--mute:#909090;--bd:#272727;--ok:#46A47A;--warn:#D99B47;--err:#F0444C;
+  min-height:100vh;background:var(--bg);color:var(--tx);font:14px/1.5 Inter,Manrope,system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+.ta *{box-sizing:border-box}
+.ta h1,.ta h2,.ta h3,.ta p{margin:0}
+.ta a{color:inherit;text-decoration:none}
+.ta .serif{font-family:Georgia,'Times New Roman',serif}
+.ta button,.ta input,.ta select{font:inherit;color:inherit}
+.ta :focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.ta-btn{background:var(--redbtn);border:0;color:#fff;padding:9px 16px;border-radius:8px;cursor:pointer;font-weight:600;transition:background .15s}
+.ta-btn:hover{background:var(--red)} .ta-btn:disabled{opacity:.5;cursor:not-allowed}
+.ta-btn.ghost{background:transparent;border:1px solid var(--bd);color:var(--tx2)} .ta-btn.ghost:hover{border-color:var(--redbd);color:#fff}
+.ta-input,.ta select.ta-input{background:var(--input);border:1px solid var(--bd);border-radius:8px;padding:9px 12px;width:100%}
+.ta-input:focus{border-color:var(--red)}
+.ta-shell{display:grid;grid-template-columns:240px 1fr;min-height:100vh}
+.ta-side{background:var(--side);border-right:1px solid var(--bd);padding:20px 12px;position:sticky;top:0;height:100vh;overflow:auto}
+.ta-brand{padding:0 8px 16px}.ta-brand b{display:block;font:700 22px Georgia,serif;letter-spacing:.08em}
+.ta-brand small{letter-spacing:.28em;color:var(--mute);font-size:10px}
+.ta-mode{display:flex;gap:8px;align-items:center;margin:0 8px 16px;font-size:11px;letter-spacing:.14em;color:var(--tx2);text-transform:uppercase}
+.ta-mode i{width:8px;height:8px;border-radius:50%;background:var(--red)}
+.ta-cat{font-size:10px;letter-spacing:.18em;color:var(--mute);text-transform:uppercase;padding:14px 8px 6px}
+.ta-nav{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;border-radius:8px;border-left:2px solid transparent;color:var(--tx2)}
+.ta-nav:hover{background:var(--hover);color:#fff}
+.ta-nav.on{background:var(--redsurf);color:#fff;border-left-color:var(--red)}
+.ta-nav.off{opacity:.45;cursor:default} .ta-nav.off:hover{background:none;color:var(--tx2)}
+.ta-nav em{font-style:normal;font-size:9px;letter-spacing:.1em;color:var(--mute);text-transform:uppercase}
+.ta-main{min-width:0}
+.ta-top{background:var(--head);border-bottom:1px solid var(--bd);padding:12px 24px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.ta-top .clock{color:var(--tx2);font-size:13px}
+.ta-user{display:flex;gap:12px;align-items:center}
+.ta-page{padding:24px;display:grid;gap:24px;max-width:1400px}
+.ta-page h1{font:600 28px Georgia,serif}
+.ta-sub{color:var(--tx2);margin-top:4px}
+.ta-grid{display:grid;gap:16px}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g2{grid-template-columns:2fr 1fr}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ta-card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:20px;min-width:0}
+.ta-card h3{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:600;margin-bottom:12px}
+.ta-kpi .v{font-size:34px;font-weight:700;line-height:1.1}
+.ta-kpi .d{font-size:12px;color:var(--tx2);margin-top:6px}.d.up{color:var(--ok)}.d.down{color:var(--err)}
+.ta-seg{display:flex;gap:4px}.ta-seg button{background:none;border:1px solid var(--bd);border-radius:8px;padding:5px 12px;color:var(--tx2);cursor:pointer}
+.ta-seg button.on{background:var(--redsurf);border-color:var(--redbd);color:#fff}
+.ta-ring{display:grid;place-items:center;position:relative}
+.ta-ring .c{position:absolute;text-align:center}.ta-ring .c b{font-size:30px;display:block}
+.ta-bar{height:6px;background:#222;border-radius:3px;overflow:hidden;margin-top:6px}.ta-bar i{display:block;height:100%;background:var(--red)}
+.ta-row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #222}.ta-row:last-child{border:0}
+.ta-tablewrap{overflow-x:auto;border:1px solid var(--bd);border-radius:12px}
+.ta table{width:100%;border-collapse:collapse}
+.ta th{background:var(--th);text-align:left;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);padding:10px 14px;cursor:default;white-space:nowrap}
+.ta th.s{cursor:pointer}
+.ta td{padding:10px 14px;border-top:1px solid #222;white-space:nowrap}
+.ta tbody tr:hover{background:var(--hover)}
+.ta-pill{border:1px solid var(--redbd);background:var(--redsurf);border-radius:999px;padding:2px 10px;font-size:12px}
+.ta-tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.ta-empty,.ta-err{padding:32px;text-align:center;color:var(--tx2)}.ta-err{color:var(--err)}
+.ta-skel{height:90px;border-radius:12px;background:linear-gradient(90deg,#141414,#1b1b1b,#141414);background-size:200% 100%;animation:ta-sk 1.2s infinite}
+@keyframes ta-sk{to{background-position:-200% 0}}
+.ta-login{min-height:100vh;display:grid;place-items:center;background:radial-gradient(60% 50% at 50% 0,#2a070b 0,#050505 70%);padding:24px}
+.ta-login form{width:min(100%,380px);display:grid;gap:16px}
+.ta-login .t{text-align:center;margin-bottom:8px}.ta-login .t b{font:700 40px Georgia,serif;letter-spacing:.1em;display:block}.ta-login .t small{letter-spacing:.35em;color:var(--tx2);font-size:11px}
+.ta-login label{display:grid;gap:6px;color:var(--tx2);font-size:13px}
+.ta-flags{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.ta-flags label{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--bd);border-radius:8px;cursor:pointer}
+.ta-note{border:1px dashed var(--redbd);background:var(--redsurf);border-radius:10px;padding:12px 16px;color:var(--tx2);font-size:13px}
+.ta-toast{position:fixed;bottom:20px;right:20px;background:var(--elev);border:1px solid var(--redbd);padding:12px 18px;border-radius:10px;z-index:50}
+.ta-drawer{position:fixed;inset:0 0 0 auto;width:min(100%,440px);background:var(--card);border-left:1px solid var(--bd);padding:24px;overflow:auto;z-index:40;display:grid;gap:16px;align-content:start}
+.ta-menu{display:none}
+@media (max-width:1100px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g2,.g3{grid-template-columns:1fr}}
+@media (max-width:820px){.ta-shell{grid-template-columns:1fr}.ta-side{position:fixed;z-index:30;width:260px;transform:translateX(-100%);transition:transform .2s}.ta-side.open{transform:none}.ta-menu{display:inline-block}.ta-page{padding:16px}.g4{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.g4{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.ta *{transition:none!important;animation:none!important}}
+.ta-field{display:grid;gap:6px;color:var(--tx2);font-size:13px}
+.ta-formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ta-actions{display:flex;gap:8px;flex-wrap:wrap}
+.ta-st-confirmed,.ta-st-reconfirmed,.ta-st-seated,.ta-st-completed{border-color:#2f5d49;background:#0f1d17}
+.ta-st-cancelled,.ta-st-no_show{border-color:#6b2328;background:#220b0d;color:var(--err)}
+.ta-st-requested,.ta-st-pending_approval,.ta-st-awaiting_payment,.ta-st-held{border-color:#6b5127;background:#1f1708;color:var(--warn)}
+.ta-cap{display:grid;grid-template-columns:70px 1fr 1fr;gap:12px;align-items:center;padding:6px 0;border-bottom:1px solid #222}
+.ta-cap .ta-bar{margin:0}.ta-cap small{color:var(--tx2)}
+.ta-banner{border:1px solid var(--bd);background:var(--card);border-radius:10px;padding:10px 14px;color:var(--tx2);font-size:13px}
+@media (max-width:600px){.ta-formgrid{grid-template-columns:1fr}.ta-cap{grid-template-columns:60px 1fr}}
+.ta-code{border:1px solid var(--red);background:var(--redsurf);border-radius:10px;padding:14px;display:grid;gap:6px}
+.ta-code b{font:700 26px ui-monospace,monospace;letter-spacing:.12em}
+.ta-card-vip{background:linear-gradient(135deg,#0b0b0b,#25090D);border:1px solid var(--redbd);border-radius:14px;padding:20px;display:grid;gap:18px;aspect-ratio:1.7;align-content:space-between}
+.ta-card-vip b{font:700 24px Georgia,serif;letter-spacing:.14em}
+.ta-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px}
+.ta-stats .ta-card{padding:14px;min-width:0}.ta-stats .v{font-size:22px;font-weight:700;overflow-wrap:anywhere}
+.ta-st-activated,.ta-st-active,.ta-st-paid{border-color:#2f5d49;background:#0f1d17}
+.ta-st-blocked,.ta-st-lost,.ta-st-revoked,.ta-st-replaced,.ta-st-retired{border-color:#6b2328;background:#220b0d;color:var(--err)}
+.ta-st-in_stock,.ta-st-draft,.ta-st-reserved,.ta-st-invoiced,.ta-st-suspended,.ta-st-invited{border-color:#6b5127;background:#1f1708;color:var(--warn)}
+.ta-bell{position:relative}.ta-bell b{position:absolute;top:-6px;right:-6px;background:var(--red);border-radius:999px;font-size:10px;min-width:16px;height:16px;display:grid;place-items:center;padding:0 4px}
+.ta-pop{position:absolute;right:0;top:44px;width:min(92vw,340px);background:var(--elev);border:1px solid var(--bd);border-radius:12px;padding:12px;z-index:45;display:grid;gap:8px}

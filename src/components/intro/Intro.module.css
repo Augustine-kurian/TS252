@@ -1,0 +1,30 @@
+.backdrop { position: fixed; inset: 0; background: #000; overflow: hidden; }
+.media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--pos-desktop, 50% 50%); pointer-events: none; }
+.still { opacity: 0; }
+.shade { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition-property: opacity; }
+.shadeChoices { opacity: 1; background: linear-gradient(90deg,
+  rgba(0,0,0,calc(var(--shade-desktop) * .38)) 0%, rgba(0,0,0,calc(var(--shade-desktop) * .51)) 35%,
+  rgba(0,0,0,calc(var(--shade-desktop) * .87)) 65%, rgba(0,0,0,var(--shade-desktop)) 100%); }
+.shadeVoice { opacity: 1; background: rgba(0,0,0,var(--shade-desktop)); }
+.controls { position: fixed; z-index: 5; right: max(16px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); display: flex; gap: 8px; }
+.controls button, .alt { background: rgba(0,0,0,.55); border: 1px solid rgba(255,255,255,.3); color: #fff; font: 500 12px/1 var(--font-ui); letter-spacing: .16em; text-transform: uppercase; padding: 12px 16px; cursor: pointer; min-height: 44px; }
+.controls .playPause { width: 44px; padding: 0; letter-spacing: 0; font-size: 11px; opacity: .7; }
+.controls .playPause:hover, .controls .playPause:focus-visible { opacity: 1; }
+.voice { position: relative; z-index: 2; min-height: 100vh; min-height: 100dvh; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 32px 20px 72px; gap: 10px; animation: in .8s ease both; text-shadow: 0 1px 12px rgba(0,0,0,.6); }
+.voice h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(32px, 6vw, 60px); margin: 18px 0; max-width: 16ch; line-height: 1.05; }
+.phrase { font-family: var(--font-display); font-size: clamp(22px, 4vw, 30px); margin: 0; color: #ff4a52; }
+.ml { margin: 0; font-size: 18px; }
+.tr { margin: 0; color: rgba(255,255,255,.75); }
+.response { font-family: var(--font-display); font-size: 30px; color: #ff4a52; }
+.actions { display: flex; flex-direction: column; gap: 10px; width: min(100%, 320px); margin-top: 18px; }
+.msg { min-height: 1.5em; color: rgba(255,255,255,.8); margin: 6px 0 0; }
+.privacy { font-size: 12px; color: rgba(255,255,255,.6); max-width: 36ch; }
+@keyframes in { from { opacity: 0; } }
+@media (max-width: 899px) {
+  .media { object-position: var(--pos-mobile, 42% 50%); }
+  .shadeChoices { background: linear-gradient(180deg,
+    rgba(0,0,0,calc(var(--shade-mobile) * .28)) 0%, rgba(0,0,0,calc(var(--shade-mobile) * .45)) 35%,
+    rgba(0,0,0,calc(var(--shade-mobile) * .85)) 70%, rgba(0,0,0,var(--shade-mobile)) 100%); }
+  .shadeVoice { background: rgba(0,0,0,var(--shade-mobile)); }
+}
+@media (prefers-reduced-motion: reduce) { .voice { animation: none; } .shade { transition: none; } }

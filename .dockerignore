@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-review
+data
+reference-media
+.corepack
+*.zip
+.env
+.git
+
+TEST-LOGINS.md
+TS252-DEMO-LOGINS.txt
+data/

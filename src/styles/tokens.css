@@ -1,0 +1,11 @@
+:root {
+  --black: #080808;
+  --white: #ffffff;
+  --red: #c91d27;
+  --red-deep: #a8161f;
+  --muted: rgba(255, 255, 255, 0.62);
+  --line: rgba(255, 255, 255, 0.22);
+  --font-display: 'Bodoni 72', Didot, 'Bodoni MT', 'Playfair Display', 'Times New Roman', serif;
+  --font-ui: 'Helvetica Neue', Inter, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  --gutter: clamp(16px, 4vw, 48px);
+}

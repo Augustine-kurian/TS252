@@ -1,0 +1,10 @@
+node_modules
+dist
+.corepack
+dist-review
+*.zip
+data/
+.env
+TEST-LOGINS.md
+TS252-DEMO-LOGINS.txt
+.DS_Store
